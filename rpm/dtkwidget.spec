@@ -1,5 +1,5 @@
 Name:           dtkwidget
-Version:        6.7.54
+Version:        6.7.55
 Release:        1%{?dist}
 Summary:        Deepin tool kit widget modules
 License:        LGPLv3+
