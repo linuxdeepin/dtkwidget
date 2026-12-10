@@ -52,9 +52,6 @@
 #include <QSignalBlocker>
 #include <QtConcurrent>
 #include <private/qprint_p.h>
-#ifdef Q_OS_LINUX
-#include <private/qcups_p.h>
-#endif
 #include <private/qprintdevice_p.h>
 #include <qpa/qplatformprintplugin.h>
 #include <qpa/qplatformprintersupport.h>
@@ -1385,18 +1382,12 @@ void DPrintPreviewDialogPrivate::setupPrinter()
     }
     //设置色彩打印
     if (supportedColorMode) {
-#ifdef Q_OS_LINUX
-        QByteArray currentColorModel = pview->printerColorModel().isEmpty() ? QByteArrayLiteral("RGB") : pview->printerColorModel();
-        QCUPSSupport::setCupsOption(printer, "ColorModel", currentColorModel);
-#else
-        Q_UNUSED(pview)
-#endif
+        const QByteArray currentColorModel = pview->printerColorModel().isEmpty()
+                ? QByteArrayLiteral("RGB") : pview->printerColorModel();
+        printer->setColorMode(currentColorModel == QByteArrayLiteral("Gray")
+                              ? QPrinter::GrayScale : QPrinter::Color);
     } else {
-#ifdef Q_OS_LINUX
-        QCUPSSupport::setCupsOption(printer, "ColorModel", "Gray");
-#else
-        Q_UNUSED(printer)
-#endif
+        printer->setColorMode(QPrinter::GrayScale);
     }
     //设置纸张打印边距
     printer->setPageMargins(QMarginsF(marginLeftSpin->value(), marginTopSpin->value(), marginRightSpin->value(), marginBottomSpin->value()), QPageLayout::Millimeter);
