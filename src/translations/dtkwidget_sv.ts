@@ -215,7 +215,7 @@
     </message>
     <message>
         <source>Narrow (mm)</source>
-        <translation>Smal (mm)</translation>
+        <translation>Smala (mm)</translation>
     </message>
     <message>
         <source>Normal (mm)</source>
@@ -223,7 +223,7 @@
     </message>
     <message>
         <source>Moderate (mm)</source>
-        <translation>Medel (mm)</translation>
+        <translation>Måttliga (mm)</translation>
     </message>
     <message>
         <source>Customize (mm)</source>
@@ -307,7 +307,7 @@
     </message>
     <message>
         <source>Collate pages</source>
-        <translation>Sortera sidor i uppsättningar</translation>
+        <translation>Samla sidor i uppsättningar</translation>
     </message>
     <message>
         <source>Print pages in order</source>
@@ -706,7 +706,7 @@
     <name>main</name>
     <message>
         <source>Collections provides the examples for dtk applications.</source>
-        <translation>Samlingar innehåller exempel på DTK-program.</translation>
+        <translation>Samlingar innehåller exempel för DTK-program.</translation>
     </message>
 </context>
 </TS>
