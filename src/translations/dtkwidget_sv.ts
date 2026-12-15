@@ -93,7 +93,7 @@
     </message>
     <message>
         <source>Dark Magenta</source>
-        <translation>Mörk magenta</translation>
+        <translation>Mörkmagenta</translation>
     </message>
     <message>
         <source>Dark Yellow</source>
@@ -299,7 +299,7 @@
     </message>
     <message>
         <source>Layout direction</source>
-        <translation>Layout-riktning</translation>
+        <translation>Layoutriktning</translation>
     </message>
     <message>
         <source>Page Order</source>
@@ -606,7 +606,7 @@
     </message>
     <message>
         <source>Homepage</source>
-        <translation>Webbplats</translation>
+        <translation>Hemsida</translation>
     </message>
     <message>
         <source>Description</source>
@@ -622,7 +622,7 @@
     </message>
     <message>
         <source>Sincerely appreciate the open-source software used.</source>
-        <translation>Stort tack till den programvara med öppen källkod som används.</translation>
+        <translation>Ett varmt tack till alla som utvecklar programvaran med öppen källkod som vi använder.</translation>
     </message>
     <message>
         <source>open-source software</source>
@@ -706,7 +706,7 @@
     <name>main</name>
     <message>
         <source>Collections provides the examples for dtk applications.</source>
-        <translation>Samlingar innehåller exempel för DTK-program.</translation>
+        <translation>Samlingar innehåller exempel på DTK-program.</translation>
     </message>
 </context>
 </TS>
