@@ -307,7 +307,7 @@
     </message>
     <message>
         <source>Collate pages</source>
-        <translation>Sortera sidor</translation>
+        <translation>Sortera sidor i uppsättningar</translation>
     </message>
     <message>
         <source>Print pages in order</source>
