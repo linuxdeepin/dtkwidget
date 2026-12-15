@@ -1065,11 +1065,18 @@ void DTitlebar::setMenu(QMenu *menu)
 {
     D_D(DTitlebar);
 
+    if (d->menu)
+        disconnect(d->menu, &QMenu::aboutToHide, d->optionButton,
+                   qOverload<>(&QWidget::update));
+
     d->menu = menu;
     if (d->menu) {
         d->menu->setAccessibleName("DTitlebarMainMenu");
         disconnect(this, &DTitlebar::optionClicked, 0, 0);
         connect(this, &DTitlebar::optionClicked, this, &DTitlebar::showMenu);
+        // FIX: bug-25253 sometimes optionButton not update after menu exec
+        connect(d->menu, &QMenu::aboutToHide, d->optionButton,
+                qOverload<>(&QWidget::update), Qt::QueuedConnection);
 
         if (DGuiApplicationHelper::isTabletEnvironment()) {
             if (QScreen *screen = QGuiApplication::primaryScreen()) {
@@ -1134,7 +1141,6 @@ void DTitlebar::showMenu()
         DStyle::setRedPointVisible(d->aboutAction, isUpdated);
 
         d->menu->exec(d->optionButton->mapToGlobal(d->optionButton->rect().bottomLeft()));
-        d->optionButton->update(); // FIX: bug-25253 sometimes optionButton not udpate after menu exec(but why?)
     }
 }
 #endif
