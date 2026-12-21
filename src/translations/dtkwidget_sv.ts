@@ -93,7 +93,7 @@
     </message>
     <message>
         <source>Dark Magenta</source>
-        <translation>Mörk magenta</translation>
+        <translation>Mörkmagenta</translation>
     </message>
     <message>
         <source>Dark Yellow</source>
@@ -215,7 +215,7 @@
     </message>
     <message>
         <source>Narrow (mm)</source>
-        <translation>Smal (mm)</translation>
+        <translation>Smala (mm)</translation>
     </message>
     <message>
         <source>Normal (mm)</source>
@@ -223,7 +223,7 @@
     </message>
     <message>
         <source>Moderate (mm)</source>
-        <translation>Medel (mm)</translation>
+        <translation>Måttliga (mm)</translation>
     </message>
     <message>
         <source>Customize (mm)</source>
@@ -299,7 +299,7 @@
     </message>
     <message>
         <source>Layout direction</source>
-        <translation>Layout-riktning</translation>
+        <translation>Layoutriktning</translation>
     </message>
     <message>
         <source>Page Order</source>
@@ -307,7 +307,7 @@
     </message>
     <message>
         <source>Collate pages</source>
-        <translation>Sortera sidor</translation>
+        <translation>Samla sidor i uppsättningar</translation>
     </message>
     <message>
         <source>Print pages in order</source>
@@ -606,7 +606,7 @@
     </message>
     <message>
         <source>Homepage</source>
-        <translation>Webbplats</translation>
+        <translation>Hemsida</translation>
     </message>
     <message>
         <source>Description</source>
@@ -622,7 +622,7 @@
     </message>
     <message>
         <source>Sincerely appreciate the open-source software used.</source>
-        <translation>Stort tack till den programvara med öppen källkod som används.</translation>
+        <translation>Ett varmt tack till alla som utvecklar programvaran med öppen källkod som vi använder.</translation>
     </message>
     <message>
         <source>open-source software</source>
