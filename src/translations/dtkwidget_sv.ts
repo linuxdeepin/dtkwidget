@@ -223,7 +223,7 @@
     </message>
     <message>
         <source>Moderate (mm)</source>
-        <translation>Måttliga (mm)</translation>
+        <translation>Måttliga marginaler (mm)</translation>
     </message>
     <message>
         <source>Customize (mm)</source>
@@ -411,7 +411,7 @@
     </message>
     <message>
         <source>Input English comma please</source>
-        <translation>Ange engelskt kommatecken</translation>
+        <translation>Ange kommatecken</translation>
     </message>
     <message>
         <source>Input page numbers like this: 1,3,5-7,11-15,18,21</source>
