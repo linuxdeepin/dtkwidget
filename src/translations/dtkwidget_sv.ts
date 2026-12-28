@@ -622,7 +622,7 @@
     </message>
     <message>
         <source>Sincerely appreciate the open-source software used.</source>
-        <translation>Ett varmt tack till alla som utvecklar programvaran med öppen källkod som vi använder.</translation>
+        <translation>Vi vill varmt tacka för programvaran med öppen källkod som vi använder.</translation>
     </message>
     <message>
         <source>open-source software</source>
