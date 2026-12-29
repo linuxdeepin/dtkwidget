@@ -19,7 +19,7 @@
     </message>
     <message>
         <source>start</source>
-        <translation>starta</translation>
+        <translation>start</translation>
     </message>
 </context>
 <context>
