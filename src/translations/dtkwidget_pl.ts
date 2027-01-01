@@ -3,7 +3,7 @@
     <name>CameraForm</name>
     <message>
         <source>Form</source>
-        <translation>Forma</translation>
+        <translation>Formularz</translation>
     </message>
     <message>
         <source>ok</source>
@@ -11,11 +11,11 @@
     </message>
     <message>
         <source>mirrored</source>
-        <translation>zduplikowany</translation>
+        <translation>odbicie lustrzane</translation>
     </message>
     <message>
         <source>Round</source>
-        <translation>Runda</translation>
+        <translation>Okrągły</translation>
     </message>
     <message>
         <source>start</source>
@@ -411,7 +411,7 @@
     </message>
     <message>
         <source>Input English comma please</source>
-        <translation>Wprowadź angielski przecinek</translation>
+        <translation>Rozdziel numery przecinkami</translation>
     </message>
     <message>
         <source>Input page numbers like this: 1,3,5-7,11-15,18,21</source>
@@ -477,7 +477,7 @@
     </message>
     <message>
         <source>Replace</source>
-        <translation>Zmień</translation>
+        <translation>Zastąp</translation>
     </message>
     <message>
         <source>This shortcut conflicts with %1, click on Add to make this shortcut effective immediately</source>
@@ -537,7 +537,7 @@
     <name>MainWindow</name>
     <message>
         <source>MainWindow</source>
-        <translation>GłówneOkno</translation>
+        <translation>Okno główne</translation>
     </message>
     <message>
         <source>This is DLabel...</source>
@@ -549,7 +549,7 @@
     </message>
     <message>
         <source>这是一个富文本编辑框</source>
-        <translation>To jest zaawansowany edytor tekstu.</translation>
+        <translation>To jest pole edycji sformatowanego tekstu.</translation>
     </message>
     <message>
         <source>warning</source>
@@ -575,7 +575,7 @@
     </message>
     <message>
         <source>Cu&amp;t</source>
-        <translation>Cu&amp;t</translation>
+        <translation>&amp;Wytnij</translation>
     </message>
     <message>
         <source>&amp;Paste</source>
@@ -691,7 +691,7 @@
     </message>
     <message>
         <source>Custom toolbar</source>
-        <translation>Niestandardowy pasek narzędzi</translation>
+        <translation>Dostosuj pasek narzędzi</translation>
     </message>
     <message>
         <source>About</source>

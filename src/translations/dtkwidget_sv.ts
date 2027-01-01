@@ -19,7 +19,7 @@
     </message>
     <message>
         <source>start</source>
-        <translation>starta</translation>
+        <translation>start</translation>
     </message>
 </context>
 <context>
@@ -126,7 +126,7 @@
     </message>
     <message>
         <source>Text to Speech</source>
-        <translation>Text till tal</translation>
+        <translation>Talsyntes</translation>
     </message>
     <message>
         <source>Translate</source>
@@ -134,7 +134,7 @@
     </message>
     <message>
         <source>Speech To Text</source>
-        <translation>Tal till text</translation>
+        <translation>Taligenkänning</translation>
     </message>
 </context>
 <context>
@@ -223,11 +223,11 @@
     </message>
     <message>
         <source>Moderate (mm)</source>
-        <translation>Måttliga (mm)</translation>
+        <translation>Måttliga marginaler (mm)</translation>
     </message>
     <message>
         <source>Customize (mm)</source>
-        <translation>Anpassa (mm)</translation>
+        <translation>Anpassade (mm)</translation>
     </message>
     <message>
         <source>Top</source>
@@ -411,7 +411,7 @@
     </message>
     <message>
         <source>Input English comma please</source>
-        <translation>Ange engelskt kommatecken</translation>
+        <translation>Ange ett kommatecken (,).</translation>
     </message>
     <message>
         <source>Input page numbers like this: 1,3,5-7,11-15,18,21</source>
@@ -503,7 +503,7 @@
     </message>
     <message>
         <source>Text to Speech</source>
-        <translation>Text till tal</translation>
+        <translation>Talsyntes</translation>
     </message>
     <message>
         <source>Translate</source>
@@ -511,7 +511,7 @@
     </message>
     <message>
         <source>Speech To Text</source>
-        <translation>Tal till text</translation>
+        <translation>Taligenkänning</translation>
     </message>
 </context>
 <context>
@@ -622,7 +622,7 @@
     </message>
     <message>
         <source>Sincerely appreciate the open-source software used.</source>
-        <translation>Ett varmt tack till alla som utvecklar programvaran med öppen källkod som vi använder.</translation>
+        <translation>Vi vill varmt tacka för programvaran med öppen källkod som vi använder.</translation>
     </message>
     <message>
         <source>open-source software</source>
