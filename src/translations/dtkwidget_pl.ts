@@ -477,7 +477,7 @@
     </message>
     <message>
         <source>Replace</source>
-        <translation>Zmień</translation>
+        <translation>Zastąp</translation>
     </message>
     <message>
         <source>This shortcut conflicts with %1, click on Add to make this shortcut effective immediately</source>
@@ -575,7 +575,7 @@
     </message>
     <message>
         <source>Cu&amp;t</source>
-        <translation>Cu&amp;t</translation>
+        <translation>&amp;Wytnij</translation>
     </message>
     <message>
         <source>&amp;Paste</source>
