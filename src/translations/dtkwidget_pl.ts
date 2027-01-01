@@ -3,7 +3,7 @@
     <name>CameraForm</name>
     <message>
         <source>Form</source>
-        <translation>Forma</translation>
+        <translation>Formularz</translation>
     </message>
     <message>
         <source>ok</source>
@@ -11,11 +11,11 @@
     </message>
     <message>
         <source>mirrored</source>
-        <translation>zduplikowany</translation>
+        <translation>odbicie lustrzane</translation>
     </message>
     <message>
         <source>Round</source>
-        <translation>Runda</translation>
+        <translation>Okrągły</translation>
     </message>
     <message>
         <source>start</source>
@@ -411,7 +411,7 @@
     </message>
     <message>
         <source>Input English comma please</source>
-        <translation>Wprowadź angielski przecinek</translation>
+        <translation>Rozdziel numery przecinkami</translation>
     </message>
     <message>
         <source>Input page numbers like this: 1,3,5-7,11-15,18,21</source>
@@ -537,7 +537,7 @@
     <name>MainWindow</name>
     <message>
         <source>MainWindow</source>
-        <translation>GłówneOkno</translation>
+        <translation>Okno główne</translation>
     </message>
     <message>
         <source>This is DLabel...</source>
@@ -691,7 +691,7 @@
     </message>
     <message>
         <source>Custom toolbar</source>
-        <translation>Niestandardowy pasek narzędzi</translation>
+        <translation>Dostosuj pasek narzędzi</translation>
     </message>
     <message>
         <source>About</source>
