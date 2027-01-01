@@ -549,7 +549,7 @@
     </message>
     <message>
         <source>这是一个富文本编辑框</source>
-        <translation>To jest zaawansowany edytor tekstu.</translation>
+        <translation>To jest pole edycji sformatowanego tekstu.</translation>
     </message>
     <message>
         <source>warning</source>
